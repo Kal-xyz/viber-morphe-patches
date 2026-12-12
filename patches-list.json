@@ -5,8 +5,9 @@
     "version": "1.0.0",
     "compatiblePackages": [
       {
-        "name": "com.viber.voip",
-        "versions": []
+        "packageName": "com.viber.voip",
+        "name": "Viber",
+        "versions": null
       }
     ],
     "use": true
@@ -17,8 +18,9 @@
     "version": "1.0.0",
     "compatiblePackages": [
       {
-        "name": "com.viber.voip",
-        "versions": []
+        "packageName": "com.viber.voip",
+        "name": "Viber",
+        "versions": null
       }
     ],
     "use": true
@@ -29,8 +31,9 @@
     "version": "1.0.0",
     "compatiblePackages": [
       {
-        "name": "com.viber.voip",
-        "versions": []
+        "packageName": "com.viber.voip",
+        "name": "Viber",
+        "versions": null
       }
     ],
     "use": true
@@ -41,8 +44,9 @@
     "version": "1.0.0",
     "compatiblePackages": [
       {
-        "name": "com.viber.voip",
-        "versions": []
+        "packageName": "com.viber.voip",
+        "name": "Viber",
+        "versions": null
       }
     ],
     "use": true
@@ -53,8 +57,9 @@
     "version": "1.0.0",
     "compatiblePackages": [
       {
-        "name": "com.viber.voip",
-        "versions": []
+        "packageName": "com.viber.voip",
+        "name": "Viber",
+        "versions": null
       }
     ],
     "use": true
